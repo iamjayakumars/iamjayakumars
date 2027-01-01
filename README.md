@@ -8,9 +8,27 @@ Students finish campus and still don't know where to go.
 I work to close that gap between campus and career.
 
 ## How I work
-- **Teach:** I teach it by building it, then help you get hired.
-- **Build:** I turn problems I see into tools.
-- **Share:** I help you build your own name, not only mine.
+Tap to open.
+
+<details>
+<summary><b>🧑‍🏫 Teach</b></summary>
+
+I teach it by building it, then help you get hired.
+</details>
+
+<details>
+<summary><b>🛠️ Build</b></summary>
+
+I turn problems I see into tools.
+[See what I've built](https://github.com/iamjayakumars?tab=repositories)
+</details>
+
+<details>
+<summary><b>📣 Share</b></summary>
+
+I help you build your own name, not only mine.
+[Say hello](https://github.com/iamjayakumars/iamjayakumars/issues/new?title=Hello+Dr.+Jay&body=I+am+building)
+</details>
 
 ## Today
 Associate Professor and Assistant Director, Career Development Centre, VIT
