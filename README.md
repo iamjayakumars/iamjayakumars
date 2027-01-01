@@ -24,10 +24,9 @@ I teach it by building it, then help you get hired.
 <details open>
 <summary><b>🔬 Research</b></summary>
 
-- Areas: malware analysis, cybersecurity, machine learning, AI in education
+- Areas: Cybersecurity, machine learning, AI in education
 - [19 Scopus-indexed publications](https://scholar.google.com/citations?user=aCCuo_IAAAAJ&hl=en), 2014 to 2023
 - Published Indian patent: Real-Time Audio Emotion Detection and Psychological Analysis System
-- Ph.D. (2019): machine learning in online education
 </details>
 
 <details open>
