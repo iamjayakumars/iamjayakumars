@@ -21,7 +21,7 @@ I teach it by building it, then help you get hired.
 - Process: software engineering, project management
 </details>
 
-<details open>
+<details>
 <summary><b>🔬 Research</b></summary>
 
 - Areas: Cybersecurity, machine learning, AI in education
