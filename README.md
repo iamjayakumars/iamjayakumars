@@ -1,10 +1,24 @@
-<h1 align="center">Hi 👋, I'm Jayakumar Sadhasivam</h1>
-<h3 align="center">A passionate educator from India</h3>
+# 👋 Hey, I'm Dr. Jay
 
-<h3 align="center"><a href = "https://github.com/JayakumarClassroom" target=_blank>Jayakumar Classroom - GitHub </a>
-<br><br>
-<a href="https://twitter.com/iamjayakumars" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="iamjayakumars" height="30" width="30" /></a>
-<a href="https://linkedin.com/in/iamjayakumars" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" alt="iamjayakumars" height="30" width="30" /></a>
-<a href="https://fb.com/iamjayakumars" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/facebook.svg" alt="iamjayakumars" height="30" width="30" /></a>
-<a href="https://instagram.com/iamjayakumars" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/instagram.svg" alt="iamjayakumars" height="30" width="30" /></a>
-</p>
+### 🛠️ Creator and builder by nature
+
+Associate Professor and Assistant Director, Career Development Centre, VIT
+
+> I teach it by building it, then help you get hired for it. 🚀
+
+## ⚡ What I do
+- 🧑‍🏫 **Teach:** learn by building
+- 🔬 **Research:** turn questions into papers and a patent
+- 💼 **Careers:** help students get hired
+- 🌍 **Open source:** build and share in public
+
+## 🏆 So far
+- 🎓 Ph.D.
+- 📄 [19 research publications](https://scholar.google.com/citations?user=aCCuo_IAAAAJ&hl=en)
+- 💡 1 published patent
+- 🦊 Founder, Mozilla Firefox VIT Club
+
+## 🤝 Say hi
+Got an idea or a project? iamjayakumars@gmail.com
+
+[🌍 Website](https://jayakumars.in/) | [💼 LinkedIn](https://linkedin.com/in/iamjayakumars) | [🐦 X](https://twitter.com/iamjayakumars) | [🏫 Classroom](https://github.com/JayakumarClassroom)
